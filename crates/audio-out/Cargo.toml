@@ -14,7 +14,7 @@ default = []
 audio-out = ["dep:cpal"]
 
 [dependencies]
-cpal = { version = "0.15", optional = true } # Apache-2.0; links ALSA on Linux
+cpal = { version = "0.17", optional = true } # Apache-2.0; links ALSA on Linux
 
 [target.'cfg(not(target_arch = "wasm32"))'.dependencies]
 log = { workspace = true }
